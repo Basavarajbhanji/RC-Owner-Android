@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="17" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2023-06-12T17:13:28Z" name="Default suite" finished-at="2023-06-12T17:49:25Z" duration-ms="2157325">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2023-06-12T17:13:28Z" name="Default test" finished-at="2023-06-12T17:49:25Z" duration-ms="2157325">
+      <class name="runner.RunCuke">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:13:28Z" name="setUpClass" finished-at="2023-06-12T17:13:31Z" duration-ms="3019" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6385b96c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:13:31Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:15:08Z" duration-ms="97191" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Adding AccessPassRquest service request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:15:08Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:18:48Z" duration-ms="220536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Add unit"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:18:48Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:20:19Z" duration-ms="90628" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Amenity booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:20:19Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:21:54Z" duration-ms="94557" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Booking a class"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:21:54Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:23:02Z" duration-ms="68911" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Finance pay bills"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:23:02Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:23:57Z" duration-ms="54616" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login and Logout"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Provis owner App Login Feature"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:23:57Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:25:14Z" duration-ms="77289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Adding delivery disposal service request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:25:14Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:26:31Z" duration-ms="77097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Move out request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:26:31Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:29:13Z" duration-ms="161257" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["My pet registration service request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:29:13Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:31:32Z" duration-ms="139273" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["NOC for traffic police for property damage"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:31:32Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:33:25Z" duration-ms="112949" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["NOC for Unit alteration"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:33:25Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:35:54Z" duration-ms="149437" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["NOC for Utility request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:35:54Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:37:11Z" duration-ms="76400" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Out of home"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:37:11Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:39:02Z" duration-ms="111038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Registration for owner"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["User registration"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:39:02Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:40:23Z" duration-ms="80698" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Report an issue against another unit"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.InvalidElementStateException">
+            <message>
+              <![CDATA[Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [8f423c61-5f73-4db8-b76e-297c5fce4856, actions {actions=[org.openqa.selenium.interactions.Sequence@2c6ed95a]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 8f423c61-5f73-4db8-b76e-297c5fce4856]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [8f423c61-5f73-4db8-b76e-297c5fce4856, actions {actions=[org.openqa.selenium.interactions.Sequence@2c6ed95a]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 8f423c61-5f73-4db8-b76e-297c5fce4856
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+at Screens.ReportAnIssueAgainstAnotherUnit.user_click_and_select_precinct_ria(ReportAnIssueAgainstAnotherUnit.java:64)
+at steps.provisSteps.user_click_and_select_precinct_ria(provisSteps.java:1113)
+at ✽.user click and select precinct RIA(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/ReportAnIssueAgainstAnotherUnit.feature:19)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidElementStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:40:23Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:41:42Z" duration-ms="79776" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Report an issue in common area"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:41:42Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:44:33Z" duration-ms="170496" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tawteeq Contract service request"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.InvalidElementStateException">
+            <message>
+              <![CDATA[Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e2a2566e-735b-41b7-9b88-96b2ccdf43c7, actions {actions=[org.openqa.selenium.interactions.Sequence@25bc36]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e2a2566e-735b-41b7-9b88-96b2ccdf43c7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e2a2566e-735b-41b7-9b88-96b2ccdf43c7, actions {actions=[org.openqa.selenium.interactions.Sequence@25bc36]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e2a2566e-735b-41b7-9b88-96b2ccdf43c7
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+at Screens.TawtheekContract.user_upload_distract_cooling_bill(TawtheekContract.java:119)
+at steps.provisSteps.user_upload_distract_cooling_bill(provisSteps.java:391)
+at ✽.user upload distractCooling bill(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/TawteeqContract.feature:24)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidElementStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:44:33Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:47:32Z" duration-ms="178681" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tawteeq NOC service request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:47:32Z" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2023-06-12T17:49:24Z" duration-ms="112382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Successfull login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Visitor mgnt service request"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.RunCuke@6986852]" started-at="2023-06-12T17:49:24Z" name="tearDownClass" finished-at="2023-06-12T17:49:25Z" duration-ms="942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.RunCuke -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

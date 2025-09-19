@@ -1,0 +1,2116 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset='UTF-8' /> 
+	<meta name='description' content='' />
+	<meta name='robots' content='noodp, noydir' />
+	<meta name='viewport' content='width=device-width, initial-scale=1' />
+	<meta id="timeStampFormat" name="timeStampFormat" content='MMM d, yyyy hh:mm:ss a'/>
+	
+        <link href='http://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600' rel='stylesheet' type='text/css' />
+        <link href="http://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link href='http://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ff53917fbbdb5ef820abbbe4d199a6942dc771ff/v3html/css/extent.css' type='text/css' rel='stylesheet' />
+	
+	<title>Extent</title>
+
+	<style type='text/css'>
+		/* json-tree */
+		.jstBracket,.jstComma,.jstValue{white-space:pre-wrap}.jstValue{font-size:10px;font-weight:400;font-family:"Lucida Console",Monaco,monospace}.jstProperty{color:#666;word-wrap:break-word}.jstBool{color:#2525CC}.jstNum{color:#D036D0}.jstNull{color:gray}.jstStr{color:#2DB669}.jstFold:after{content:' -';cursor:pointer}.jstExpand{white-space:normal}.jstExpand:after{content:' +';cursor:pointer}.jstFolded{white-space:normal!important}.jstHiddenBlock{display:none}
+			
+	</style>
+	
+	<script type="text/javascript">
+		/*! json-tree - v0.2.2 - 2017-09-25, MIT LICENSE */
+		var JSONTree=function(){var n={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#x27;","/":"&#x2F;"},t=0,r=0;this.create=function(n,t){return r+=1,N(u(n,0,!1),{class:"jstValue"})};var e=function(t){return t.replace(/[&<>'"]/g,function(t){return n[t]})},s=function(){return r+"_"+t++},u=function(n,t,r){if(null===n)return f(r?t:0);switch(typeof n){case"boolean":return l(n,r?t:0);case"number":return i(n,r?t:0);case"string":return o(n,r?t:0);default:return n instanceof Array?a(n,t,r):c(n,t,r)}},c=function(n,t,r){var e=s(),u=Object.keys(n).map(function(r){return j(r,n[r],t+1,!0)}).join(m()),c=[g("{",r?t:0,e),N(u,{id:e}),p("}",t)].join("\n");return N(c,{})},a=function(n,t,r){var e=s(),c=n.map(function(n){return u(n,t+1,!0)}).join(m());return[g("[",r?t:0,e),N(c,{id:e}),p("]",t)].join("\n")},o=function(n,t){var r=e(JSON.stringify(n));return N(v(r,t),{class:"jstStr"})},i=function(n,t){return N(v(n,t),{class:"jstNum"})},l=function(n,t){return N(v(n,t),{class:"jstBool"})},f=function(n){return N(v("null",n),{class:"jstNull"})},j=function(n,t,r){var s=v(e(JSON.stringify(n))+": ",r),c=N(u(t,r,!1),{});return N(s+c,{class:"jstProperty"})},m=function(){return N(",\n",{class:"jstComma"})},N=function(n,t){return d("span",t,n)},d=function(n,t,r){return"<"+n+Object.keys(t).map(function(n){return" "+n+'="'+t[n]+'"'}).join("")+">"+r+"</"+n+">"},g=function(n,t,r){return N(v(n,t),{class:"jstBracket"})+N("",{class:"jstFold",onclick:"JSONTree.toggle('"+r+"')"})};this.toggle=function(n){var t=document.getElementById(n),r=t.parentNode,e=t.previousElementSibling;""===t.className?(t.className="jstHiddenBlock",r.className="jstFolded",e.className="jstExpand"):(t.className="",r.className="",e.className="jstFold")};var p=function(n,t){return N(v(n,t),{})},v=function(n,t){return Array(2*t+1).join(" ")+n};return this}();
+	</script>
+</head>
+	<body class='extent standard default hide-overflow bdd-report'>
+		<div id='theme-selector' alt='Click to toggle theme. To enable by default, use theme configuration.' title='Click to toggle theme. To enable by default, use theme configuration.'>
+			<span><i class='material-icons'>desktop_windows</i></span>
+		</div>
+<nav>
+	<div class="nav-wrapper">
+        <a href="#!" class="brand-logo black"><img src="http://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ff53917fbbdb5ef820abbbe4d199a6942dc771ff/commons/img/logo.png"></a>
+		<!-- slideout menu -->
+		<ul id='slide-out' class='side-nav fixed hide-on-med-and-down'>
+			<li class='waves-effect active'><a href='#!' view='test-view' onclick="configureView(0);chartsView('test');"><i class='material-icons'>dashboard</i></a></li>
+			<li class='waves-effect'><a href='#!' view='exception-view' onclick="configureView(2)"><i class='material-icons'>bug_report</i></a></li>
+			<li class='waves-effect'><a href='#!' onclick="configureView(-1);chartsView('dashboard');" view='dashboard-view'><i class='material-icons'>track_changes</i></a></li>
+		</ul>
+		<!-- report name -->
+		<span class='report-name'>Provis Mobile Cucumber Extent Report</span>
+		<!-- report headline -->
+		<span class='report-headline'></span>
+		<!-- nav-right -->
+		<ul id='nav-mobile' class='right hide-on-med-and-down nav-right'>
+			<a href='#!'>
+			<span class='label blue darken-3 suite-start-time'>Jun 12, 2023 10:43:29 pm</span>
+			</a>
+		</ul>
+	</div>
+</nav>		<!-- container -->
+		<div class='container'>
+<div id='test-view' class='view'>
+	<section id='controls'>
+		<div class='controls grey lighten-4'>
+			<!-- test toggle -->
+			<div class='chip transparent'>
+				<a class='dropdown-button tests-toggle' data-activates='tests-toggle' data-constrainwidth='true' data-beloworigin='true' data-hover='true' href='#'>
+				<i class='material-icons'>warning</i> Status
+				</a>
+				<ul id='tests-toggle' class='dropdown-content'>
+										<li status='pass'><a href='#!'>Pass <i class='material-icons green-text'>check_circle</i></a></li>
+					<li status='fail'><a href='#!'>Fail <i class='material-icons red-text'>cancel</i></a></li>
+					<li class='divider'></li>
+					<li status='clear' clear='true'><a href='#!'>Clear Filters <i class='material-icons'>clear</i></a></li>
+				</ul>
+			</div>
+			<!-- test toggle -->
+			<!-- category toggle -->
+			<!-- category toggle -->
+			<!-- clear filters -->
+			<div class='chip transparent hide'>
+				<a class='' id='clear-filters' alt='Clear Filters' title='Clear Filters'>
+				<i class='material-icons'>close</i> Clear
+				</a>
+			</div>
+			<!-- clear filters -->
+			<!-- enable dashboard -->
+			<div id='toggle-test-view-charts' class='chip transparent'>
+				<a class='pink-text' id='enable-dashboard' alt='Enable Dashboard' title='Enable Dashboard'>
+				<i class='material-icons'>track_changes</i> Dashboard
+				</a>
+			</div>
+			<!-- enable dashboard -->
+			<!-- search -->
+			<div class='chip transparent' alt='Search Tests' title='Search Tests'>
+				<a href="#" class='search-div'>
+				<i class='material-icons'>search</i> Search
+				</a>
+				<div class='input-field left hide'>
+					<input id='search-tests' type='text' class='validate browser-default' placeholder='Search Tests...'>
+				</div>
+			</div>
+			<!-- search -->
+		</div>
+	</section>
+
+	
+	<div class='subview-left left'>
+		<div class='view-summary'>
+			<ul id='test-collection' class='test-collection'>
+				<li class='test displayed active has-leaf fail' status='fail' bdd='true' test-id='1'>
+					<div class='test-heading'>
+						<span class='test-name'>Adding AccessPassRquest service request</span>
+						<span class='test-time'>Jun 12, 2023 10:43:31 pm</span>
+						<span class='test-status right fail'>Fail</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+<div class='scenario outline node' test-id='2' status='fail'>
+
+	<span class='duration right label'>00 35 52.792</span>
+	<div class="bdd-test">
+		<div class="scenario-name"><span class='status fail' title='Fail'><i class='material-icons'>cancel</i></span> Scenario Outline: Successfull login</div>
+	</div>
+	
+		<div class='node-desc'><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>adf3bb@mail499.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>9d09a1@mail9e8.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table></div>
+	
+	
+	<ul class='steps'>
+		<li test-id='3' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='5' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='6' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='7' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='8' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='9' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='10' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='11' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_access_pass_rquest()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on AccessPassRquest</h6>
+
+				</li>
+				<li test-id='12' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_the_unit_number()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select the unitNumber</h6>
+
+				</li>
+				<li test-id='13' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_selects_access_type()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user selects access type</h6>
+
+				</li>
+				<li test-id='14' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_select_reason_for_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will select reason for request</h6>
+
+				</li>
+				<li test-id='15' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_number_of_cards()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter number of cards</h6>
+
+				</li>
+				<li test-id='16' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_remarks()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter remarks</h6>
+
+				</li>
+				<li test-id='17' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_access_pass_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click AccessPassSubmit</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='20' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='22' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='23' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='24' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='25' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='26' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='27' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='28' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_add_unit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on Add unit</h6>
+
+				</li>
+				<li test-id='29' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_i_am_a_tenant()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on I am a tenant</h6>
+
+				</li>
+				<li test-id='30' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_next_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on next au</h6>
+
+				</li>
+				<li test-id='31' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_select_community_unit_number_dd()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on select community unit number dd</h6>
+
+				</li>
+				<li test-id='32' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_and_selects_community_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and selects community AU</h6>
+
+				</li>
+				<li test-id='33' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_and_selects_precinct_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and selects precinct AU</h6>
+
+				</li>
+				<li test-id='34' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_and_selects_unit_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and selects unit AU</h6>
+
+				</li>
+				<li test-id='35' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_unit_details_done()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on unitDetails done</h6>
+
+				</li>
+				<li test-id='36' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_resident_details1_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on resident details1 AU</h6>
+
+				</li>
+				<li test-id='37' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_contact_number_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters contact number AU</h6>
+
+				</li>
+				<li test-id='38' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_the_occupation_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select the occupation AU</h6>
+
+				</li>
+				<li test-id='39' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_the_nationality_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select the nationality AU</h6>
+
+				</li>
+				<li test-id='40' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_resident_done_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click resident Done AU</h6>
+
+				</li>
+				<li test-id='41' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_occupancy_details_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on occupancy details AU</h6>
+
+				</li>
+				<li test-id='42' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_start_date()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select start date</h6>
+
+				</li>
+				<li test-id='43' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_end_date_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select end date AU</h6>
+
+				</li>
+				<li test-id='44' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_id_proof_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads ID proof AU</h6>
+
+				</li>
+				<li test-id='45' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_agreement_copy_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads agreement copy AU</h6>
+
+				</li>
+				<li test-id='46' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_occupancy_submit_au()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on occupancy submit AU</h6>
+
+				</li>
+				<li test-id='47' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_final_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on final submit</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='50' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='52' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='53' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='54' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='55' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='56' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_classes_and_offerings()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on classes and offerings</h6>
+
+				</li>
+				<li test-id='57' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_amenity_booking()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Amenity booking</h6>
+
+				</li>
+				<li test-id='58' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_book_now_ab()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on book now AB</h6>
+
+				</li>
+				<li test-id='59' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_number_of_attendees_ab()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters number of attendees AB</h6>
+
+				</li>
+				<li test-id='60' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_the_date_ab()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select the date AB</h6>
+
+				</li>
+				<li test-id='61' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_time_ab()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select time AB</h6>
+
+				</li>
+				<li test-id='62' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_pay_and_book_ab()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on pay and book AB</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='65' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='67' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='68' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='69' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='70' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='71' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_my_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on my community</h6>
+
+				</li>
+				<li test-id='72' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_select_a_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user select a community</h6>
+
+				</li>
+				<li test-id='73' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_classes_and_offerings()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on classes and offerings</h6>
+
+				</li>
+				<li test-id='74' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_book_now()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click on book now</h6>
+
+				</li>
+				<li test-id='75' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_selects_week()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user selects week</h6>
+
+				</li>
+				<li test-id='76' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_selects_schedules()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user selects Schedules</h6>
+
+				</li>
+				<li test-id='77' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_selects_unit_ca()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and selects unit CA</h6>
+
+				</li>
+				<li test-id='78' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_number_of_applicants()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters number of applicants</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='81' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='83' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "adf3bb@mail499.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='84' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='85' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='86' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='87' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_my_finances()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on my finances</h6>
+
+				</li>
+				<li test-id='88' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_pay_bills_fbp()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on pay bills FBP</h6>
+
+				</li>
+				<li test-id='89' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_pay_now_fpb()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on pay now FPB</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='104' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='106' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='107' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='108' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='109' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='110' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='111' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='112' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_delivery_disposal()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click DeliveryDisposal</h6>
+
+				</li>
+				<li test-id='113' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_contact_person_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter contact person name</h6>
+
+				</li>
+				<li test-id='114' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_contact_person_number()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter contact person number</h6>
+
+				</li>
+				<li test-id='115' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_select_type_of_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will select type of request</h6>
+
+				</li>
+				<li test-id='116' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_select_no_items()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will select no.Items</h6>
+
+				</li>
+				<li test-id='117' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_delivery_date()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select DeliveryDate</h6>
+
+				</li>
+				<li test-id='118' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_item_description()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter item description</h6>
+
+				</li>
+				<li test-id='119' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on submit</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='122' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='124' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "9d09a1@mail9e8.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='125' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='126' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='127' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='128' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='129' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='130' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_move_outrequest()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on MoveOutrequest</h6>
+
+				</li>
+				<li test-id='131' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_reason_for_leaving()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter reason for leaving</h6>
+
+				</li>
+				<li test-id='132' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_location_for_leaving_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter location for leaving MOR</h6>
+
+				</li>
+				<li test-id='133' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_furniture_move_out_date_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select furniture move out date MOR</h6>
+
+				</li>
+				<li test-id='134' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_preffered_time_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select preffered time MOR</h6>
+
+				</li>
+				<li test-id='135' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_move_out_date_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select move out date MOR</h6>
+
+				</li>
+				<li test-id='136' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_selects_move_out_time_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and selects move out time MOR</h6>
+
+				</li>
+				<li test-id='137' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clik_submit_mor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clik submit MOR</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='140' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='142' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='143' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='144' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='145' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='146' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='147' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='148' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_my_pet_registration()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click MyPetRegistration</h6>
+
+				</li>
+				<li test-id='149' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_select_pet_type()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will select PetType</h6>
+
+				</li>
+				<li test-id='150' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_select_pet_gender()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will select PetGender</h6>
+
+				</li>
+				<li test-id='151' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_breed_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter breed name</h6>
+
+				</li>
+				<li test-id='152' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_microchip_number()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter Microchip number</h6>
+
+				</li>
+				<li test-id='153' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_pet_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter petName</h6>
+
+				</li>
+				<li test-id='154' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_pet_age()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter petAge</h6>
+
+				</li>
+				<li test-id='155' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_pet_colour()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter petColour</h6>
+
+				</li>
+				<li test-id='156' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_pet_weight()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter petWeight</h6>
+
+				</li>
+				<li test-id='157' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_upload_pet_photo()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will upload petPhoto</h6>
+
+				</li>
+				<li test-id='158' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_upload_medical_report()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will upload medicalReport</h6>
+
+				</li>
+				<li test-id='159' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_upload_pet_id()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will upload petID</h6>
+
+				</li>
+				<li test-id='160' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_submit_mpr()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on submit MPR</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='163' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='165' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='166' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='167' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='168' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='169' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='170' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='171' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_noc_traffic_police_for_property_damage()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on NOC traffic police for property damage</h6>
+
+				</li>
+				<li test-id='172' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_driving_license()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads Driving license</h6>
+
+				</li>
+				<li test-id='173' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_local_authority_report()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads local authority report</h6>
+
+				</li>
+				<li test-id='174' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_vehicle_registration_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads vehicle registration copy</h6>
+
+				</li>
+				<li test-id='175' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_proof_of_payment()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads proof of payment</h6>
+
+				</li>
+				<li test-id='176' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_comment()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters comment</h6>
+
+				</li>
+				<li test-id='177' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_submit_noctp()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click submit NOCTP</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='180' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='182' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='183' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='184' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='185' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='186' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='187' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='188' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_noc_for_unit_alteration()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on NOC for UnitAlteration</h6>
+
+				</li>
+				<li test-id='189' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_and_selects_the_noc_ua_unit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and selects the NOC_UA Unit</h6>
+
+				</li>
+				<li test-id='190' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_type_of_alteration()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters type of alteration</h6>
+
+				</li>
+				<li test-id='191' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_name_of_contractor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters name of contractor</h6>
+
+				</li>
+				<li test-id='192' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_conntacxt_person_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters conntacxtPersonName</h6>
+
+				</li>
+				<li test-id='193' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_email_nocua()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters email_NOCUA</h6>
+
+				</li>
+				<li test-id='194' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_phone_number_nocua()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters phoneNumber_NOCUA</h6>
+
+				</li>
+				<li test-id='195' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_consultant_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters consultant name</h6>
+
+				</li>
+				<li test-id='196' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_proposed_archie_layout()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads Proposed_Archie_layout</h6>
+
+				</li>
+				<li test-id='197' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_liense_of_appointed_cntractor()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads liense of appointed cntractor</h6>
+
+				</li>
+				<li test-id='198' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_additional_note_nocua()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters additional note NOCUA</h6>
+
+				</li>
+				<li test-id='199' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clik_submit_nocua()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clik submit NOCUA</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='202' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='204' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='205' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='206' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='207' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='208' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='209' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='210' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_noc_for_utilities()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on NOC for Utilities</h6>
+
+				</li>
+				<li test-id='211' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.clicks_and_selects_the_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And clicks and selects the Community</h6>
+
+				</li>
+				<li test-id='212' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.clicks_and_selcts_the_precincts()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And clicks and selcts the Precincts</h6>
+
+				</li>
+				<li test-id='213' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_and_selects_the_unit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and selects the Unit</h6>
+
+				</li>
+				<li test-id='214' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_title_deed()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads titleDeed</h6>
+
+				</li>
+				<li test-id='215' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_addc_clearance()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads ADDC clearance</h6>
+
+				</li>
+				<li test-id='216' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_owner_eid_front_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user upload owner EID FrontSideCopy</h6>
+
+				</li>
+				<li test-id='217' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_owner_eid_back_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user upload owner EID BackSideCopy</h6>
+
+				</li>
+				<li test-id='218' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clik_utilities_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clik UtilitiesSubmit</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='221' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='223' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='224' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='225' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='226' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='227' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_out_home()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on out home</h6>
+
+				</li>
+				<li test-id='228' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_new()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on new</h6>
+
+				</li>
+				<li test-id='229' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_go_date()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click go date</h6>
+
+				</li>
+				<li test-id='230' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_go_next_button()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on go next button</h6>
+
+				</li>
+				<li test-id='231' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_hour()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select hour</h6>
+
+				</li>
+				<li test-id='232' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_minutes()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select minutes</h6>
+
+				</li>
+				<li test-id='233' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_go_time_next_button()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click go time next button</h6>
+
+				</li>
+				<li test-id='234' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clcik_back_date()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clcik back date</h6>
+
+				</li>
+				<li test-id='235' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_back_next_button()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on back next button</h6>
+
+				</li>
+				<li test-id='236' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clcik_and_select_back_hours()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clcik and select back hours</h6>
+
+				</li>
+				<li test-id='237' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clcik_and_select_back_minutes()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clcik and select back minutes</h6>
+
+				</li>
+				<li test-id='238' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clcik_back_time_next_button()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clcik back time next button</h6>
+
+				</li>
+				<li test-id='239' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clcik_and_select_unit_number_dropdown()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clcik and select unit number dropdown</h6>
+
+				</li>
+				<li test-id='240' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_emergency_contact_name_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter Emergency contact name OOH</h6>
+
+				</li>
+				<li test-id='241' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_emergency_cotact_email_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter emergency cotact email OOH</h6>
+
+				</li>
+				<li test-id='242' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_emergency_contact_number_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter emergency contact number OOH</h6>
+
+				</li>
+				<li test-id='243' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_emergency_contact_emirates_id_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter emergency contact emirates ID OOH</h6>
+
+				</li>
+				<li test-id='244' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enter_note_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter note OOH</h6>
+
+				</li>
+				<li test-id='245' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_submit_button_ooh()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on submit button OOH</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='270' class='node scenario Fail' status='Fail'>
+			<div class="step-name" title="()"><span class='status fail' title='Fail'><i class='material-icons'>cancel</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='272' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='273' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='274' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='275' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='276' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_report_an_issue_in_dashboard()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Report an issue in dashboard</h6>
+
+				</li>
+				<li test-id='277' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_report_an_issue_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Report an issue RIC</h6>
+
+				</li>
+				<li test-id='278' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_report_an_issue_against_another_unit_ria()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click report an issue against another unit RIA</h6>
+
+				</li>
+				<li test-id='279' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_image_ria()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads image RIA</h6>
+
+				</li>
+				<li test-id='280' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_category_ria()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select category RIA</h6>
+
+				</li>
+				<li test-id='281' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_community_ria()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select community RIA</h6>
+
+				</li>
+				<li test-id='282' class='gc and Fail' status='Fail'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_precinct_ria()"><span class='status fail' title='Fail'><i class='material-icons'>cancel</i></span>And user click and select precinct RIA</h6>
+
+							<textarea disabled class="code-block">org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [8f423c61-5f73-4db8-b76e-297c5fce4856, actions {actions=[org.openqa.selenium.interactions.Sequence@2c6ed95a]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 8f423c61-5f73-4db8-b76e-297c5fce4856
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+	at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+	at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+	at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+	at Screens.ReportAnIssueAgainstAnotherUnit.user_click_and_select_precinct_ria(ReportAnIssueAgainstAnotherUnit.java:64)
+	at steps.provisSteps.user_click_and_select_precinct_ria(provisSteps.java:1113)
+	at ✽.user click and select precinct RIA(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/ReportAnIssueAgainstAnotherUnit.feature:19)
+</textarea>
+				</li>
+				<li test-id='283' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_unit_number_ria()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user click and select unit number RIA</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='284' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_additional_note_ria()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user enters additional note RIA</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='285' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_done_ria()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user click on Done RIA</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='286' class='gc * Pass' status='Pass'>
+					<h6 class="step-name" title="AFTER"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>steps.Hooks.afterHook(io.cucumber.java.Scenario)</h6>
+
+							<div class="node-step">Successfull login</div>
+							<div class='screenshots'>
+								<img width='80' height='40' onerror='this.style.display="none"' data-featherlight='target/cucumber-reports/advanced-reports/extentreports/screenshotsembedded1.png' src='target/cucumber-reports/advanced-reports/extentreports/screenshotsembedded1.png'>
+							</div>
+				</li>
+			</ul>
+		</li>
+		<li test-id='288' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='290' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='291' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='292' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='293' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='294' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_report_an_issue_in_dashboard()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Report an issue in dashboard</h6>
+
+				</li>
+				<li test-id='295' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_report_an_issue_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Report an issue RIC</h6>
+
+				</li>
+				<li test-id='296' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_report_a_issue_in_common_area_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on report a issue in common area RIC</h6>
+
+				</li>
+				<li test-id='297' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_image_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user upload image RIC</h6>
+
+				</li>
+				<li test-id='298' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_selects_precinct_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and selects precinct RIC</h6>
+
+				</li>
+				<li test-id='299' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_floor_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select floor RIC</h6>
+
+				</li>
+				<li test-id='300' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_and_select_common_area_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and select common area RIC</h6>
+
+				</li>
+				<li test-id='301' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_enters_additional_ote_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enters additional ote RIC</h6>
+
+				</li>
+				<li test-id='302' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_done_ric()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on Done RIC</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='305' class='node scenario Fail' status='Fail'>
+			<div class="step-name" title="()"><span class='status fail' title='Fail'><i class='material-icons'>cancel</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='307' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='308' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='309' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='310' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='311' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='312' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='313' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_tawteeq_contract()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on TawteeqContract</h6>
+
+				</li>
+				<li test-id='314' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_selects_the_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will selects the community</h6>
+
+				</li>
+				<li test-id='315' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_selects_the_unit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will selects the unit</h6>
+
+				</li>
+				<li test-id='316' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_tenant_eid_front_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads tenant_EID FrontSideCopy</h6>
+
+				</li>
+				<li test-id='317' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_tenant_eid_back_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads tenant_EID BackSideCopy</h6>
+
+				</li>
+				<li test-id='318' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_owner_eid_front_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads owner_EID FrontSideCopy</h6>
+
+				</li>
+				<li test-id='319' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_owner_eid_back_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads owner_EID BackSideCopy</h6>
+
+				</li>
+				<li test-id='320' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_addc_bill()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads ADDCBill</h6>
+
+				</li>
+				<li test-id='321' class='gc and Fail' status='Fail'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_distract_cooling_bill()"><span class='status fail' title='Fail'><i class='material-icons'>cancel</i></span>And user upload distractCooling bill</h6>
+
+							<textarea disabled class="code-block">org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [e2a2566e-735b-41b7-9b88-96b2ccdf43c7, actions {actions=[org.openqa.selenium.interactions.Sequence@25bc36]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e2a2566e-735b-41b7-9b88-96b2ccdf43c7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+	at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+	at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+	at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+	at Screens.TawtheekContract.user_upload_distract_cooling_bill(TawtheekContract.java:119)
+	at steps.provisSteps.user_upload_distract_cooling_bill(provisSteps.java:391)
+	at ✽.user upload distractCooling bill(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/TawteeqContract.feature:24)
+</textarea>
+				</li>
+				<li test-id='322' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_upload_the_title_deed()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user will upload the Title Deed</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='323' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_signed_tenacy_contract()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user upload signed Tenacy Contract</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='324' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_tawtheeq_waiver_liability_form()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user upload Tawtheeq waiver liability form</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='325' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_proof_of_payment()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user upload proof of payment</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='326' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_select_the_request_tenant_to_pay()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user select the request tenant to pay</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='327' class='gc and Skip' status='Skip'>
+					<h6 class="step-name" title="steps.provisSteps.user_click_on_tawteeq_contract_submit()"><span class='status skip' title='Skip'><i class='material-icons'>redo</i></span>And user click on TawteeqContract_submit</h6>
+
+							<div class="node-step">Step skipped</div>
+				</li>
+				<li test-id='328' class='gc * Pass' status='Pass'>
+					<h6 class="step-name" title="AFTER"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>steps.Hooks.afterHook(io.cucumber.java.Scenario)</h6>
+
+							<div class="node-step">Successfull login</div>
+							<div class='screenshots'>
+								<img width='80' height='40' onerror='this.style.display="none"' data-featherlight='target/cucumber-reports/advanced-reports/extentreports/screenshotsembedded2.png' src='target/cucumber-reports/advanced-reports/extentreports/screenshotsembedded2.png'>
+							</div>
+				</li>
+			</ul>
+		</li>
+		<li test-id='330' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='332' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='333' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='334' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='335' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='336' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='337' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='338' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_tawteeq_noc()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on TawteeqNOC</h6>
+
+				</li>
+				<li test-id='339' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_clicks_and_selects_the_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will clicks and selects the Community</h6>
+
+				</li>
+				<li test-id='340' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_selects_the_unit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and selects the Unit</h6>
+
+				</li>
+				<li test-id='341' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_title_deed()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user upload titleDeed</h6>
+
+				</li>
+				<li test-id='342' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_eid_front_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads EID FrontSideCopy</h6>
+
+				</li>
+				<li test-id='343' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_eid_back_side_copy()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads EID BackSideCopy</h6>
+
+				</li>
+				<li test-id='344' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_upload_signed_tawteeq_noc()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user upload signed TawteeqNOC</h6>
+
+				</li>
+				<li test-id='345' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_uploads_add_bill()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads ADDBill</h6>
+
+				</li>
+				<li test-id='346' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_clik_tawteeq_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clik TawteeqSubmit</h6>
+
+				</li>
+			</ul>
+		</li>
+		<li test-id='349' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Successfull login</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='351' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='352' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='353' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='354' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='355' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_services()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on services</h6>
+
+				</li>
+				<li test-id='356' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_new_service_request()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on newServiceRequest</h6>
+
+				</li>
+				<li test-id='357' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_visitor_mgnt()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on visitorMgnt</h6>
+
+				</li>
+				<li test-id='358' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_mobile_number()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter mobileNumber</h6>
+
+				</li>
+				<li test-id='359' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_visitor_name()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter VisitorName</h6>
+
+				</li>
+				<li test-id='360' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enter_visitor_email()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter VisitorEmail</h6>
+
+				</li>
+				<li test-id='361' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_upload_visitor_id()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will upload VisitorID</h6>
+
+				</li>
+				<li test-id='362' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_community()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select Community</h6>
+
+				</li>
+				<li test-id='363' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_unitnumber()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select unitnumber</h6>
+
+				</li>
+				<li test-id='364' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_check_indate()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select CheckIndate</h6>
+
+				</li>
+				<li test-id='365' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_check_in_time()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select CheckInTime</h6>
+
+				</li>
+				<li test-id='366' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_and_select_check_outdate()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click and select CheckOutdate</h6>
+
+				</li>
+				<li test-id='367' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_add_additional_note()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will add additional note</h6>
+
+				</li>
+				<li test-id='368' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_visitor_submit()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will click on VisitorSubmit</h6>
+
+				</li>
+			</ul>
+		</li>
+	</ul>
+</div>
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='19'>
+					<div class='test-heading'>
+						<span class='test-name'>Add unit</span>
+						<span class='test-time'>Jun 12, 2023 10:45:08 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='49'>
+					<div class='test-heading'>
+						<span class='test-name'>Amenity booking</span>
+						<span class='test-time'>Jun 12, 2023 10:48:48 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='64'>
+					<div class='test-heading'>
+						<span class='test-name'>Booking a class</span>
+						<span class='test-time'>Jun 12, 2023 10:50:19 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='80'>
+					<div class='test-heading'>
+						<span class='test-name'>Finance pay bills</span>
+						<span class='test-time'>Jun 12, 2023 10:51:54 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active has-leaf pass' status='pass' bdd='true' test-id='91'>
+					<div class='test-heading'>
+						<span class='test-name'>Provis owner App Login Feature</span>
+						<span class='test-time'>Jun 12, 2023 10:53:03 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+<div class='scenario outline node' test-id='92' status='pass'>
+
+	<span class='duration right label'>00 00 54.573</span>
+	<div class="bdd-test">
+		<div class="scenario-name"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span> Scenario Outline: Login and Logout</div>
+	</div>
+	
+		<div class='node-desc'><br><br><table class='markup-table table '><tr><td>email</td><td>password</td></tr><tr><td>d255d6@maila42.com</td><td>EX@logi(123</td></tr></table></div>
+	
+	
+	<ul class='steps'>
+		<li test-id='93' class='node scenario Pass' status='Pass'>
+			<div class="step-name" title="()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Login and Logout</div>
+
+
+			<ul class='gc steps'>
+				<li test-id='95' class='gc given Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_enters_email_as_and_password_as(java.lang.String,java.lang.String)"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>Given User will enters Email as "d255d6@maila42.com" and Password as "EX@logi(123"</h6>
+
+				</li>
+				<li test-id='96' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_login()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on Login</h6>
+
+				</li>
+				<li test-id='97' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='98' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.again_click_on_the_got_it()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And Again Click on the GOT IT</h6>
+
+				</li>
+				<li test-id='99' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_more()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on more</h6>
+
+				</li>
+				<li test-id='100' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_got_it_again()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on GOT IT again</h6>
+
+				</li>
+				<li test-id='101' class='gc and Pass' status='Pass'>
+					<h6 class="step-name" title="steps.provisSteps.user_will_click_on_logout()"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And User will click on logout</h6>
+
+				</li>
+			</ul>
+		</li>
+	</ul>
+</div>
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='103'>
+					<div class='test-heading'>
+						<span class='test-name'>Adding delivery disposal service request</span>
+						<span class='test-time'>Jun 12, 2023 10:53:57 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='121'>
+					<div class='test-heading'>
+						<span class='test-name'>Move out request</span>
+						<span class='test-time'>Jun 12, 2023 10:55:14 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='139'>
+					<div class='test-heading'>
+						<span class='test-name'>My pet registration service request</span>
+						<span class='test-time'>Jun 12, 2023 10:56:32 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='162'>
+					<div class='test-heading'>
+						<span class='test-name'>NOC for traffic police for property damage</span>
+						<span class='test-time'>Jun 12, 2023 10:59:13 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='179'>
+					<div class='test-heading'>
+						<span class='test-name'>NOC for Unit alteration</span>
+						<span class='test-time'>Jun 12, 2023 11:01:32 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='201'>
+					<div class='test-heading'>
+						<span class='test-name'>NOC for Utility request</span>
+						<span class='test-time'>Jun 12, 2023 11:03:25 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='220'>
+					<div class='test-heading'>
+						<span class='test-name'>Out of home</span>
+						<span class='test-time'>Jun 12, 2023 11:05:54 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active has-leaf pass' status='pass' bdd='true' test-id='247'>
+					<div class='test-heading'>
+						<span class='test-name'>User registration</span>
+						<span class='test-time'>Jun 12, 2023 11:07:11 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+<div class='scenario node' test-id='248' status='pass'>
+
+	<span class='duration right label'>00 01 51.007</span>
+	<div class="bdd-test">
+		<div class="scenario-name"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span> Scenario: Registration for owner</div>
+	</div>
+	
+	
+	
+	<ul class='steps'>
+		<li test-id='250' class='node when Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_click_on_register_button())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>When User click on Register button</div>
+
+
+		</li>
+		<li test-id='251' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_selects_user_type_and_click_next())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user selects user type and click next</div>
+
+
+		</li>
+		<li test-id='252' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_will_enter_email_id_and_click_verify())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user will enter emailID and click verify</div>
+
+
+		</li>
+		<li test-id='253' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_click_on_close_popup())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on close popup</div>
+
+
+		</li>
+		<li test-id='254' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_click_on_community_details())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on community details</div>
+
+
+		</li>
+		<li test-id='255' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.click_and_select_the_r_community())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and select the R_community</div>
+
+
+		</li>
+		<li test-id='256' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.click_and_select_the_r_precinct())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and select the R_Precinct</div>
+
+
+		</li>
+		<li test-id='257' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.click_and_select_the_r_unit_and_click_on_done())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And click and select the R_unit and click on Done</div>
+
+
+		</li>
+		<li test-id='258' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_enter_r_name())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter R_name</div>
+
+
+		</li>
+		<li test-id='259' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_enter_r_phone_number())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter R_phoneNumber</div>
+
+
+		</li>
+		<li test-id='260' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_enter_po_box_number())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter PO Box number</div>
+
+
+		</li>
+		<li test-id='261' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_enter_passport_o_remirates_id())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user enter passportORemirates_ID</div>
+
+
+		</li>
+		<li test-id='262' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_enter_city_or_country())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user Enter city_OR_Country</div>
+
+
+		</li>
+		<li test-id='263' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_clicks_and_select_nationality())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user clicks and select nationality</div>
+
+
+		</li>
+		<li test-id='264' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_click_and_selects_sales_and_purchase_agreement_date())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click and selects sales and purchase agreement date</div>
+
+
+		</li>
+		<li test-id='265' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_uploads_r_title_deed())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads R_titleDeed</div>
+
+
+		</li>
+		<li test-id='266' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_uploads_r_emirates_id())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user uploads R_Emirates_ID</div>
+
+
+		</li>
+		<li test-id='267' class='node and Pass' status='Pass'>
+			<div class="step-name" title="(steps.provisSteps.user_click_on_r_submit())"><span class='status pass' title='Pass'><i class='material-icons'>check_circle</i></span>And user click on R_submit</div>
+
+
+		</li>
+	</ul>
+</div>
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='269'>
+					<div class='test-heading'>
+						<span class='test-name'>Report an issue against another unit</span>
+						<span class='test-time'>Jun 12, 2023 11:09:02 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='287'>
+					<div class='test-heading'>
+						<span class='test-name'>Report an issue in common area</span>
+						<span class='test-time'>Jun 12, 2023 11:10:23 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='304'>
+					<div class='test-heading'>
+						<span class='test-name'>Tawteeq Contract service request</span>
+						<span class='test-time'>Jun 12, 2023 11:11:42 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='329'>
+					<div class='test-heading'>
+						<span class='test-name'>Tawteeq NOC service request</span>
+						<span class='test-time'>Jun 12, 2023 11:14:33 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+				<li class='test displayed active  pass' status='pass' bdd='true' test-id='348'>
+					<div class='test-heading'>
+						<span class='test-name'>Visitor mgnt service request</span>
+						<span class='test-time'>Jun 12, 2023 11:17:32 pm</span>
+						<span class='test-status right pass'>Pass</span>
+					</div>
+					<div class='test-content hide'>
+<div class="sr-filters bdd-filters">
+	<a class="btn-floating waves-effect waves-light pass green" title="pass"><i class='material-icons'>check_circle</i></a>
+	<a class="btn-floating waves-effect waves-light fail red" title="fail"><i class='material-icons'>cancel</i></a>
+	<a class="btn-floating waves-effect waves-light skip blue" title="skip"><i class='material-icons'>redo</i></a>
+	<a class="btn-floating waves-effect waves-light clear grey" title="clear"><i class='material-icons'>clear</i></a>
+</div>
+
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	
+	
+	<!-- subview left -->
+	<div class='subview-right left'>
+		<div class='view-summary'>
+			<div id='step-filters' class="right sr-filters">
+				<a class="btn-floating waves-effect waves-light green" status="pass" alt="pass" title="pass"><i class="material-icons">check_circle</i></a>
+				<a class="btn-floating waves-effect waves-light red" status="fail" alt="fail" title="fail"><i class="material-icons">cancel</i></a>
+				<a class="btn-floating waves-effect waves-light red darken-4" status="fatal" alt="fatal" title="fatal"><i class="material-icons">cancel</i></a>
+				<a class="btn-floating waves-effect waves-light pink text-lighten-1" status="error" alt="error" title="error"><i class="material-icons">error</i></a>
+				<a class="btn-floating waves-effect waves-light orange" alt="warning" status="warning" title="warning"><i class="material-icons">warning</i></a>
+				<a class="btn-floating waves-effect waves-light teal" status="skip" alt="skip" title="skip"><i class="material-icons">redo</i></a>
+				<a class="btn-floating waves-effect waves-light grey" status="clear" alt="Clear filters" title="Clear filters"><i class="material-icons">clear</i></a>
+			</div>
+			<h5 class='test-name'></h5>
+		</div>
+	</div>
+	<!-- subview right -->
+<div id='test-view-charts' class='subview-full'>
+    <div id='charts-row' class='row nm-v nm-h'>
+        <div class='col s12 m4 l4 np-h'>
+            <div class='card-panel nm-v'>
+                <div class='left panel-name'>Features</div>
+                <div class='chart-box' style="max-height:94px;">
+                    <canvas id='parent-analysis' width='90' height='70'></canvas>
+                </div>
+                <div class='block text-small'>
+                    <span class='tooltipped' data-position='top' data-tooltip='$94%'>
+                    <span class='strong'>18</span> features passed</span>
+                </div>
+                <div class='block text-small'>
+                    <span class='strong tooltipped' data-position='top' data-tooltip='5%'>
+                    1</span> features failed, 
+                    <span class='strong tooltipped' data-position='top' data-tooltip='0%'>
+                    0</span> skipped
+                </div>
+            </div>
+        </div>
+        <div class='col s12 m4 l4 np-h'>
+            <div class='card-panel nm-v'>
+                <div class='left panel-name'>Scenarios</div>
+                <div class='chart-box' style="max-height:94px;">
+                    <canvas id='child-analysis' width='90' height='70'></canvas>
+                </div>
+                <div class='block text-small'>
+                    <span class='tooltipped' data-position='top' data-tooltip='89%'>
+                    <span class='strong'>17</span> scenarios passed</span>
+                </div>
+                <div class='block text-small'>
+                    <span class='strong tooltipped' data-position='top' data-tooltip='10%'>
+                    2</span> scenarios failed, 
+                    <span class='strong tooltipped' data-position='top' data-tooltip='0%'>
+                    0</span> skipped, 
+                    <span class='strong tooltipped' data-position='top' data-tooltip='0%'>
+                    0</span> others
+                </div>
+            </div>
+        </div>
+        <div class='col s12 m4 l4 np-h'>
+            <div class='card-panel nm-v'>
+                <div class='left panel-name'>Steps</div>
+                <div class='chart-box' style="max-height:94px;">
+                    <canvas id='grandchild-analysis' width='90' height='70'></canvas>
+                </div>
+                <div class='block text-small'>
+                    <span class='tooltipped' data-position='top' data-tooltip='96%'>
+                    <span class='strong'>282</span> steps passed</span>
+                </div>
+                <div class='block text-small'>
+                    <span class='strong tooltipped' data-position='top' data-tooltip='0%'>
+                    2</span> steps failed, 
+                    <span class='strong tooltipped' data-position='top' data-tooltip='3%'>
+                    9</span> skipped, 
+                    <span class='strong tooltipped' data-position='top' data-tooltip='0%'>
+                    0</span> others
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="timeline-chart" class="row nm-v nm-h">
+        <div class="col s12 m12 l12 np-h">
+            <div class="card-panel">
+                <div class='left panel-name'>Timeline (seconds)</div>
+                <div class="chart-box" style="width:98%;max-height:145px;">
+                    <canvas id="timeline" height="120"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></div>
+<!-- test view --><div id='exception-view' class='view hide'>
+	<section id='controls'>
+		<div class='controls grey lighten-4'>
+			<!-- search -->
+			<div class='chip transparent' alt='Search Tests' title='Search Tests'>
+				<a href="#" class='search-div'>
+				<i class='material-icons'>search</i> Search
+				</a>
+				<div class='input-field left hide'>
+					<input id='search-tests' type='text' class='validate browser-default' placeholder='Search Tests...'>
+				</div>
+			</div>
+			<!-- search -->
+		</div>
+	</section>
+	<div class='subview-left left'>
+		<div class='view-summary'>
+			<ul id='exception-collection' class='exception-collection'>
+				<li class='exception displayed active'>
+					<div class='exception-heading'>
+						<span class='exception-name'>org.openqa.selenium.InvalidElementStateException</span>
+						<span class='exception-count right'><span class='label red lighten-1 white-text'>2</span></span>
+					</div>
+					<div class='exception-content hide'>
+						<div class='exception-tests'>
+							<table class='bordered table-results'>
+								<thead>
+									<tr>
+										<th>Timestamp</th>
+										<th>TestName</th>
+										<th>StackTrace</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>Jun 12, 2023 11:10:06 pm</td>
+										<td class='linked' test-id='282'>And user click and select precinct RIA</td>
+										<td>
+											<textarea disabled class="code-block">org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [8f423c61-5f73-4db8-b76e-297c5fce4856, actions {actions=[org.openqa.selenium.interactions.Sequence@2c6ed95a]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 8f423c61-5f73-4db8-b76e-297c5fce4856
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+	at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+	at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+	at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+	at Screens.ReportAnIssueAgainstAnotherUnit.user_click_and_select_precinct_ria(ReportAnIssueAgainstAnotherUnit.java:64)
+	at steps.provisSteps.user_click_and_select_precinct_ria(provisSteps.java:1113)
+	at ✽.user click and select precinct RIA(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/ReportAnIssueAgainstAnotherUnit.feature:19)
+</textarea>
+										</td>
+									</tr>
+									<tr>
+										<td>Jun 12, 2023 11:14:22 pm</td>
+										<td class='linked' test-id='321'>And user upload distractCooling bill</td>
+										<td>
+											<textarea disabled class="code-block">org.openqa.selenium.InvalidElementStateException: Unable to perform W3C actions. Check the logcat output for possible error reports and make sure your input actions chain is valid.
+Build info: version: '4.10.0', revision: 'c14d967899'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [8f423c61-5f73-4db8-b76e-297c5fce4856, actions {actions=[org.openqa.selenium.interactions.Sequence@2c6ed95a]}]
+Capabilities {appium:appActivity: ae.provis.myportal.MainActi..., appium:appPackage: ae.provis.myportal, appium:databaseEnabled: false, appium:desired: {appActivity: ae.provis.myportal.MainActi..., appPackage: ae.provis.myportal, deviceName: cbb085cc, noReset: true, platformName: ANDROID, platformVersion: 9}, appium:deviceApiLevel: 28, appium:deviceManufacturer: Xiaomi, appium:deviceModel: Redmi Note 6 Pro, appium:deviceName: cbb085cc, appium:deviceScreenDensity: 440, appium:deviceScreenSize: 1080x2280, appium:deviceUDID: cbb085cc, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:noReset: true, appium:pixelRatio: 2.75, appium:platformVersion: 9, appium:statBarHeight: 88, appium:takesScreenshot: true, appium:viewportRect: {height: 1974, left: 0, top: 88, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 8f423c61-5f73-4db8-b76e-297c5fce4856
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:67)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:484)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:199)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:132)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:262)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:531)
+	at org.openqa.selenium.remote.RemoteWebDriver.perform(RemoteWebDriver.java:603)
+	at utilities.ScrollUtil.doSwipe(ScrollUtil.java:37)
+	at utilities.ScrollUtil.swipeUp(ScrollUtil.java:65)
+	at Screens.ReportAnIssueAgainstAnotherUnit.user_click_and_select_precinct_ria(ReportAnIssueAgainstAnotherUnit.java:64)
+	at steps.provisSteps.user_click_and_select_precinct_ria(provisSteps.java:1113)
+	at ✽.user click and select precinct RIA(file:///C:/Users/SPURGE/eclipse-workspace/Provis_owner_android/resources/features/ReportAnIssueAgainstAnotherUnit.feature:19)
+</textarea>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class='subview-right left'>
+		<div class='view-summary'>
+			<h5 class='exception-name'></h5>
+		</div>
+	</div>
+</div>
+<!-- exception view --><div id='dashboard-view' class='view hide'>
+	<div class='card-panel transparent np-v'>
+		<h5>Dashboard</h5>
+
+		<div class='row'>
+			<div class='col s2'>
+				<div class='card-panel r'>
+					Features
+					<div class='panel-lead'>19</div>
+				</div>
+			</div>
+			<div class='col s2'>
+				<div class='card-panel r'>
+					Scenarios
+					<div class='panel-lead'>19</div>
+				</div>
+			</div>
+			<div class='col s2'>
+				<div class='card-panel r'>
+					Steps
+					<div class='panel-lead'>293</div>
+				</div>
+			</div>
+			<div class='col s2'>
+				<div class='card-panel r'>
+					Start
+					<div class='panel-lead'>Jun 12, 2023 10:43:29 pm</div>
+				</div>
+			</div>
+			<div class='col s2'>
+				<div class='card-panel r'>
+			 		End
+			 		<div class='panel-lead'>Jun 12, 2023 11:19:24 pm</div>
+				</div>
+			</div>
+			<div class='col s2'>
+				<div class='card-panel r'>
+					Time Taken
+					<div class='panel-lead'>00 35 55.498</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- dashboard view -->
+		</div>
+		<!-- container -->
+		<script>
+			var statusGroup = {
+                parentCount: 19,
+				passParent: 18,
+				failParent: 1,
+				fatalParent: 0,
+				errorParent: 0,
+				warningParent: 0,
+				skipParent: 0,
+				childCount: 19,
+				passChild: 17,
+				failChild: 2,
+				fatalChild: 0,
+				errorChild: 0,
+				warningChild: 0,
+				skipChild: 0,
+				infoChild: 0,
+				grandChildCount: 293,
+				passGrandChild: 282,
+				failGrandChild: 2,
+				fatalGrandChild: 0,
+				errorGrandChild: 0,
+				warningGrandChild: 0,
+				skipGrandChild: 9,
+				infoGrandChild: 0,
+			};
+			</script>
+		
+		<script>
+			var timeline = {
+			        "Adding AccessPassRquest service request":2152.808,"Add unit":0,"Amenity booking":0,"Booking a class":0,"Finance pay bills":0,"Provis owner App Login Feature":54.573,"Adding delivery disposal service request":0,"Move out request":0,"My pet registration service request":0,"NOC for traffic police for property damage":0,"NOC for Unit alteration":0,"NOC for Utility request":0,"Out of home":0,"User registration":111.007,"Report an issue against another unit":0,"Report an issue in common area":0,"Tawteeq Contract service request":0,"Tawteeq NOC service request":0,"Visitor mgnt service request":0
+			};
+		</script>
+		
+		  <script src='http://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ff53917fbbdb5ef820abbbe4d199a6942dc771ff/v3html/js/extent.js' type='text/javascript'></script>
+		
+		
+		<script type='text/javascript'>
+				
+		</script> 
+
+	</body>
+</html>
